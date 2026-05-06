@@ -1,1 +1,0 @@
-# Creative-Technologies-AL-4-Digital-Portfolio
